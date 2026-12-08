@@ -1,16 +1,14 @@
-function CourseCard(){
+function CourseCard(props){
     const course ={
         title: "React",
         lessons: 60,
-        duration: 10,
         price: 100,
     };
 return(
     <div>
-        <p>course name is {course.title}</p>
-        <p>lessons: {course.lessons}</p>
-        <p>duration: {course.duration} hours</p>
-        <p>price: ${course.price}</p>
+        <p>course name is {props.title}</p>
+        <p>lessons: {props.lessons}</p>
+        <p>price: ${props.price}</p>
     </div>
 )
 }
