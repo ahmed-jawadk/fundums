@@ -1,0 +1,35 @@
+.course-card {
+  min-width: 0;
+  padding: 28px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px var(--shadow);
+  transition: box-shadow 0.2s, background-color 0.2s, border-color 0.2s;
+}
+.course-card:hover {
+  box-shadow: 0 12px 32px var(--shadow-hover);
+}
+.course-card p {
+  margin: 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.course-card p:first-child {
+  margin-bottom: 20px;
+  color: var(--text);
+  font-size: 22px;
+  font-weight: bold;
+}
+.course-card p:nth-child(2) {
+  padding-bottom: 20px;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border);
+}
+.course-card p:last-child {
+  padding-top: 20px;
+  color: var(--accent-text);
+  font-size: 20px;
+  font-weight: bold;
+}

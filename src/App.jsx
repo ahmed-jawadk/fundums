@@ -9,23 +9,18 @@ function App() {
   return (
     <>
       <Header />
-      <CourseCard
-        title="react"
-        lessons={60}
-        price={100}
-      />
-      <CourseCard title="VUE"
-        lessons={50}
-        price={80}
-      />
-      <CourseCard title="CSS"
-        lessons={40}
-        price={60}
-      />
-      <CourseCard title="HTML"
-        lessons={30}
-        price={50}
-      />
+      <main>
+        <div className="courses" id="courses">
+          <CourseCard title="HTML" lessons={30} price={15} />
+          <CourseCard title="CSS" lessons={60} price={35} />
+          <CourseCard title="JS" lessons={80} price={50} />
+          <CourseCard title="Reactjs" lessons={70} price={40} />
+          <CourseCard title="Git" lessons={20} price={15} />
+          <CourseCard title="Github" lessons={25} price={20} />
+          <CourseCard title="TypeScript" lessons={40} price={30} />
+          <CourseCard title="Gulpjs" lessons={20} price={15} />
+        </div>
+      </main>
       <Footer />
     </>
   )

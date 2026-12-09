@@ -1,4 +1,5 @@
 import Navbar from './Navbar'
+import ThemeToggle from './ThemeToggle'
 import "./header.css";
 
 function Header(){
@@ -7,7 +8,10 @@ function Header(){
             <div className="site-logo">
                 <a href="#" className="logo">elzero</a>
             </div>
-            <Navbar />
+            <div className="site-actions">
+                <Navbar />
+                <ThemeToggle />
+            </div>
         </header>
     )
 }

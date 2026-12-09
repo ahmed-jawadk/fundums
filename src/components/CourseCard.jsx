@@ -1,11 +1,8 @@
+import "./course-card.css";
+
 function CourseCard(props){
-    const course ={
-        title: "React",
-        lessons: 60,
-        price: 100,
-    };
 return(
-    <div>
+    <div className="course-card">
         <p>course name is {props.title}</p>
         <p>lessons: {props.lessons}</p>
         <p>price: ${props.price}</p>
