@@ -1,11 +1,11 @@
 import "./course-card.css";
 
-function CourseCard(props){
+function CourseCard(title, lessons, price){
 return(
     <div className="course-card">
-        <p>course name is {props.title}</p>
-        <p>lessons: {props.lessons}</p>
-        <p>price: ${props.price}</p>
+        <p>course name is {title}</p>
+        <p>lessons: {lessons}</p>
+        <p>price: ${price}</p>
     </div>
 )
 }
