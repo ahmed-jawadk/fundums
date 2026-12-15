@@ -1,6 +1,7 @@
 import "./course-card.css";
 
-function CourseCard(title, lessons, price){
+function CourseCard({course}){
+    const {title, lessons, price} = course;
 return(
     <div className="course-card">
         <p>course name is {title}</p>
