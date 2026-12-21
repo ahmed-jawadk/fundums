@@ -15,8 +15,12 @@ function App() {
       <Header />
       <main>
         <div className="courses" id="courses">
-          <CourseCard course={HTMLCourse} />
-
+          <CourseCard course={HTMLCourse} >
+          <a href="https://www.google.com" target="_blank">Go to Google</a>
+          </CourseCard>
+          <CourseCard course={{title: "CSS",  price: 12}} />
+          <CourseCard course={{title: "JavaScript", lessons: 50, price: 20}}>
+            </CourseCard>
         </div>
       </main>
       <Footer />
