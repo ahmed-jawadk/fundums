@@ -1,35 +1,46 @@
 .course-card {
   min-width: 0;
-  padding: 28px;
+  padding: 20px;
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-top: 4px solid var(--accent);
-  border-radius: 16px;
+  border-radius: 8px;
   box-shadow: 0 8px 24px var(--shadow);
   transition: box-shadow 0.2s, background-color 0.2s, border-color 0.2s;
+  position: relative;
 }
 .course-card:hover {
   box-shadow: 0 12px 32px var(--shadow-hover);
 }
-.course-card p {
-  margin: 0;
-  line-height: 1.6;
-  overflow-wrap: anywhere;
+.course-card h3 {
+  margin-top: 0;
 }
-.course-card p:first-child {
-  margin-bottom: 20px;
-  color: var(--text);
-  font-size: 22px;
-  font-weight: bold;
-}
-.course-card p:nth-child(2) {
-  padding-bottom: 20px;
+.course-card .lessons-count {
   color: var(--text-muted);
-  border-bottom: 1px solid var(--border);
 }
-.course-card p:last-child {
-  padding-top: 20px;
-  color: var(--accent-text);
-  font-size: 20px;
+.course-card .info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--border);
+  padding-top: 15px;
+}
+.course-card .info .free {
+  background-color: #F44336;
+  color: white;
+  padding: 3px 10px 4px;
   font-weight: bold;
+  font-size: 12px;
+  border-radius: 6px;
+}
+.course-card .special {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #009688;
+  color: white;
+  padding: 3px 10px 4px;
+  font-weight: bold;
+  font-size: 12px;
+  border-radius: 6px;
 }

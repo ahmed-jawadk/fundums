@@ -1,16 +1,21 @@
 import "./course-card.css";
 
 function CourseCard({ course, children }) {
-    const { title = "Unknown", lessons, price = 0 } = course;
-    let priceText = price === 0 ? "Free" : `$${price} USD`;
-    let lessonsText = lessons === undefined ? "No lessons" : `${lessons} lessons`;
-    return (
-        <div className="course-card">
-            <p>course name is {title}</p>
-            <p>lessons: {lessonsText}</p>
-            <p>price: {priceText}</p>
-            {children}
-        </div>
-    );
+  const { title, lessons, price = 0, challenges, isSpecial = false } = course;
+  return (
+    <div className="course-card">
+      <h3>{title}</h3>
+      <p className="lessons-count">
+        {lessons === undefined ? "No Lessons" : `Lesssons Count: ${lessons}`}
+      </p>
+      <div className="info">
+        {price === 0 ? <span className="free">Free</span> : <span>{price} EGP</span>}
+        <span>{challenges === "Yes" ? "Has Challenges" : "No Challenges"}</span>
+      </div>
+      {isSpecial && <span className="special">Special</span>}
+      {children}
+    </div>
+  );
 }
+
 export default CourseCard;

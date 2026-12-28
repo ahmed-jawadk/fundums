@@ -18,9 +18,9 @@ function App() {
           <CourseCard course={HTMLCourse} >
           <a href="https://www.google.com" target="_blank">Go to Google</a>
           </CourseCard>
-          <CourseCard course={{title: "CSS",  price: 12}} />
-          <CourseCard course={{title: "JavaScript", lessons: 50, price: 20}}>
-            </CourseCard>
+          <CourseCard course={{title: "CSS",  price: 12, challenges: "No"}} />
+          <CourseCard course={{title: "JavaScript", lessons: 50, price: 20, challenges: "Yes", isSpecial: true}}>
+          </CourseCard>
         </div>
       </main>
       <Footer />
