@@ -6,7 +6,7 @@ function CourseCard({ course, children }) {
     <div className="course-card">
       <h3>{title}</h3>
       <p className="lessons-count">
-        {lessons === undefined ? "No Lessons" : `Lesssons Count: ${lessons}`}
+        {lessons === undefined ? "No Lessons" : `Lessons Count: ${lessons}`}
       </p>
       <div className="info">
         {price === 0 ? <span className="free">Free</span> : <span>{price} EGP</span>}

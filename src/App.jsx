@@ -1,31 +1,27 @@
-import './App.css'
-import CourseCard from './components/CourseCard'
-import Footer from './components/layout/Footer'
-import Header from './components/layout/Header'
-
+import "./App.css";
+import CourseCard from "./components/CourseCard";
+import Header from "./components/layout/Header";
+import Footer from "./components/layout/Footer";
+import courses from "./data/courses";
 
 function App() {
-  const HTMLCourse = {
-    title: "HTML",
-    lessons: 30,
-    price: 15
-  }
+
+  // const specialCourses = courses.filter((course) => course.isSpecial === true);
+  // console.log(specialCourses);
+
   return (
     <>
       <Header />
       <main>
         <div className="courses" id="courses">
-          <CourseCard course={HTMLCourse} >
-          <a href="https://www.google.com" target="_blank">Go to Google</a>
-          </CourseCard>
-          <CourseCard course={{title: "CSS",  price: 12, challenges: "No"}} />
-          <CourseCard course={{title: "JavaScript", lessons: 50, price: 20, challenges: "Yes", isSpecial: true}}>
-          </CourseCard>
+          {courses.filter((course) => course.isSpecial === true).map((course) => {
+            return <CourseCard key={course.id} course={course} />;
+          })}
         </div>
       </main>
       <Footer />
     </>
-  )
+  );
 }
 
 export default App;
